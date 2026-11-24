@@ -44,6 +44,7 @@ solve every day one leetcode problem
 | [0645-set-mismatch](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0645-set-mismatch/) | Easy |
 | [0682-baseball-game](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0682-baseball-game/) | Easy |
 | [0724-find-pivot-index](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0724-find-pivot-index/) | Easy |
+| [0739-daily-temperatures](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0739-daily-temperatures/) | Medium |
 | [0852-peak-index-in-a-mountain-array](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
 | [0867-transpose-matrix](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0867-transpose-matrix/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0875-koko-eating-bananas/) | Medium |
@@ -408,6 +409,7 @@ solve every day one leetcode problem
 | [0042-trapping-rain-water](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0042-trapping-rain-water/) | Hard |
 | [0155-min-stack](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0155-min-stack/) | Medium |
 | [0682-baseball-game](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0682-baseball-game/) | Easy |
+| [0739-daily-temperatures](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0739-daily-temperatures/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
@@ -419,6 +421,7 @@ solve every day one leetcode problem
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0042-trapping-rain-water/) | Hard |
+| [0739-daily-temperatures](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0739-daily-temperatures/) | Medium |
 ## Segment Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
