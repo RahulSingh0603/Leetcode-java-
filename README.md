@@ -157,6 +157,7 @@ solve every day one leetcode problem
 | [0061-rotate-list](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0061-rotate-list/) | Medium |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
 | [0086-partition-list](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0086-partition-list/) | Medium |
+| [0160-intersection-of-two-linked-lists](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0237-delete-node-in-a-linked-list](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0237-delete-node-in-a-linked-list/) | Medium |
 | [0328-odd-even-linked-list](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0328-odd-even-linked-list/) | Medium |
 ## Simulation
@@ -201,6 +202,7 @@ solve every day one leetcode problem
 | [0061-rotate-list](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0061-rotate-list/) | Medium |
 | [0075-sort-colors](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0075-sort-colors/) | Medium |
 | [0086-partition-list](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0086-partition-list/) | Medium |
+| [0160-intersection-of-two-linked-lists](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0202-happy-number](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0202-happy-number/) | Easy |
 | [0283-move-zeroes](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0283-move-zeroes/) | Easy |
@@ -293,6 +295,7 @@ solve every day one leetcode problem
 | [0037-sudoku-solver](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0037-sudoku-solver/) | Hard |
 | [0041-first-missing-positive](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0041-first-missing-positive/) | Hard |
 | [0073-set-matrix-zeroes](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0073-set-matrix-zeroes/) | Medium |
+| [0160-intersection-of-two-linked-lists](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0202-happy-number](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0202-happy-number/) | Easy |
 | [0217-contains-duplicate](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0268-missing-number/) | Easy |
