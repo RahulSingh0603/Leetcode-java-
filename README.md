@@ -160,6 +160,7 @@ solve every day one leetcode problem
 | [0160-intersection-of-two-linked-lists](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0237-delete-node-in-a-linked-list](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0237-delete-node-in-a-linked-list/) | Medium |
 | [0328-odd-even-linked-list](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0328-odd-even-linked-list/) | Medium |
+| [1721-swapping-nodes-in-a-linked-list](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/1721-swapping-nodes-in-a-linked-list/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -208,6 +209,7 @@ solve every day one leetcode problem
 | [0283-move-zeroes](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0283-move-zeroes/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [1721-swapping-nodes-in-a-linked-list](https://github.com/rahul8287988137-boop/Leetcode-java-/tree/main/1721-swapping-nodes-in-a-linked-list/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
